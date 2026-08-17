@@ -66,7 +66,7 @@ npm run dev       # http://localhost:3000
 
 ---
 
-## Architecture
+## Architecture and Design
 
 ```
 lib/types.ts    Canonical domain model
